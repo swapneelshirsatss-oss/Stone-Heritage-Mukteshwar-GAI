@@ -1,7 +1,7 @@
 /**
  * Stone Heritage Mukteshwar — Master Hospitality Data Hub
  * 
- * Centralized data repository for property metadata, verified 9-room inventory,
+ * Centralized data repository for property metadata, verified 7-room inventory,
  * high-converting direct booking CRO perks, pure vegetarian dining policies,
  * nearby attractions, testimonials, FAQs, and WhatsApp concierge generators.
  * 
@@ -73,7 +73,7 @@ export const RESORT_CONTACT = {
   gmapsLink: "https://maps.google.com/maps?cid=5074157692820223333",
   gmapsCid: "https://maps.google.com/maps?cid=5074157692820223333",
   hasMap: "https://maps.google.com/maps?cid=5074157692820223333",
-  totalRooms: 9,
+  totalRooms: 7,
   priceRange: "₹1,500 - ₹15,000",
   currenciesAccepted: "INR",
   paymentAccepted: "Cash, Credit Card, Debit Card, UPI, Net Banking",
@@ -204,7 +204,7 @@ export const operationalPolicies: OperationalPolicies = {
 };
 
 /**
- * 9 Verified Room Inventory Units (Ground Truth — AGENTS.md Rule 10A)
+ * 7 Verified Room Inventory Units (Ground Truth — AGENTS.md Rule 10A)
  * Fully typed with Direct-Booking CRO pricing and OTA disparity metrics.
  */
 export const ROOMS_INVENTORY: RoomOption[] = [
@@ -737,7 +737,7 @@ export const FAQS: FAQItem[] = [
   {
     category: "Rooms & Cottages",
     question: "What room configurations are available at Stone Heritage Mukteshwar?",
-    answer: "Stone Heritage offers 9 verified room units: Brass Room (1 King Bed, 2–3 guests), Copper Room (1 King Bed + Sofa Bed, 2–4 guests), Vintage Stone Room (1 King Bed, 2–3 guests), Iron Room (1 King Bed, 2 guests), Cedar Room (1 Queen Bed, 2 guests), Stonewood Family Retreat (2 King Beds, living lounge & balcony, 4–6 guests), Stone and Story Room (1 King Bed, 2–3 guests), Himalayan Workation Room (Dedicated Workstation Setup, 1–2 guests), and Stone Cottage Room (1 King Bed, standalone sunset terrace, 2–4 guests)."
+    answer: "Stone Heritage offers 7 verified room units: Brass Room (1 King Bed, 2–3 guests), Copper Room (1 King Bed + Sofa Bed, 2–4 guests), Vintage Stone Room (1 King Bed, 2–3 guests), Iron Room (1 King Bed, 2 guests), Cedar Room (1 Queen Bed, 2 guests), Stonewood Family Retreat (2 King Beds, living lounge & balcony, 4–6 guests), Stone and Story Room (1 King Bed, 2–3 guests), Himalayan Workation Room (Dedicated Workstation Setup, 1–2 guests), and Stone Cottage Room (1 King Bed, standalone sunset terrace, 2–4 guests)."
   },
   {
     category: "Dining & Food",
@@ -793,7 +793,7 @@ export const CONTACT_FAQS: FAQItem[] = [
   {
     category: "Rooms & Cottages",
     question: "What makes Stone Heritage suitable for family reunions or group bookings?",
-    answer: "With 9 distinct rooms sleeping up to 25+ guests total — including the Stonewood Family Retreat (2 King Beds, 4-6 guests) and Copper Room (King Bed + Sofa Bed) — families can easily combine adjoining cottage rooms with private lawns, group bonfires, and customized pure vegetarian catering."
+    answer: "With 7 distinct rooms sleeping up to 25+ guests total — including the Stonewood Family Retreat (2 King Beds, 4-6 guests) and Copper Room (King Bed + Sofa Bed) — families can easily combine adjoining cottage rooms with private lawns, group bonfires, and customized pure vegetarian catering."
   },
   {
     category: "Location & Transit",

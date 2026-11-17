@@ -70,7 +70,7 @@ A remote work trip only succeeds if the technical fundamentals hold up under the
 
 ## Stone Heritage Mukteshwar's Dedicated Workation Setup
 
-Situated along the scenic Bhowali-Dhanachuli Road, [Stone Heritage Mukteshwar](/our-story/) is a boutique 9-unit heritage homestay crafted from natural mountain stone and fragrant cedar wood. Founded and operated by local mountain hosts **Akash**, **Harsh**, and **Priyanka**, along with caretakers Naveen and Pawan, the stay combines high-speed tech infrastructure with authentic Kumaoni warmth.
+Situated along the scenic Bhowali-Dhanachuli Road, [Stone Heritage Mukteshwar](/our-story/) is a boutique 7-unit heritage homestay crafted from natural mountain stone and fragrant cedar wood. Founded and operated by local mountain hosts **Akash**, **Harsh**, and **Priyanka**, along with caretakers Naveen and Pawan, the stay combines high-speed tech infrastructure with authentic Kumaoni warmth.
 
 ### Included Amenities for Remote Working Guests:
 * **Fiber-Optic Wi-Fi:** High-speed optical fiber coverage across all stone cottages, family suites, and garden seating areas.

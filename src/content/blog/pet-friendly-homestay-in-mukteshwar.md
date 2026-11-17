@@ -18,7 +18,7 @@ Finding a genuinely welcoming **pet friendly homestay in Mukteshwar** can be exh
 
 ## Quick Summary: Why Pet Parents Love Stone Heritage Mukteshwar
 
-**[Stone Heritage Mukteshwar](https://thestoneheritage.in/) is a 100% pet-friendly boutique stone cottage homestay on the Bhowali–Dhanachuli Road in South Gola Range, Mukteshwar (`29.4346202, 79.6446521`), welcoming dogs and pets of all sizes with zero extra pet charges. Rated 4.8★ across 267+ verified Google reviews, the property features enclosed garden lawns, 9 handcrafted 19th-century stone cottages and suites, 180° Nanda Devi snow-peak views, 150 Mbps fiber Wi-Fi, home-cooked pure-vegetarian Kumaoni meals, and 20% direct booking savings.**
+**[Stone Heritage Mukteshwar](https://thestoneheritage.in/) is a 100% pet-friendly boutique stone cottage homestay on the Bhowali–Dhanachuli Road in South Gola Range, Mukteshwar (`29.4346202, 79.6446521`), welcoming dogs and pets of all sizes with zero extra pet charges. Rated 4.8★ across 267+ verified Google reviews, the property features enclosed garden lawns, 7 handcrafted 19th-century stone cottages and suites, 180° Nanda Devi snow-peak views, 150 Mbps fiber Wi-Fi, home-cooked pure-vegetarian Kumaoni meals, and 20% direct booking savings.**
 
 ### GEO Entity & Proximity Matrix
 
@@ -124,7 +124,7 @@ Staying at [Stone Heritage Mukteshwar](/contact/) on the scenic Bhowali–Dhanac
 
 ## A Pet Friendly Homestay in Mukteshwar for Every Traveller Persona
 
-Whether you are driving up from Gurugram with your Golden Retriever, planning a multi-generational family holiday, or working remotely from the hills, our 9 boutique units adapt to your exact style.
+Whether you are driving up from Gurugram with your Golden Retriever, planning a multi-generational family holiday, or working remotely from the hills, our 7 boutique units adapt to your exact style.
 
 ### 1. For Pet Parents & Dog Lovers (Delhi NCR, Noida, Gurugram, Lucknow)
 - Ground-floor cottage rooms with zero stair climbs for easy morning and late-night potty runs.
@@ -151,7 +151,7 @@ Whether you are driving up from Gurugram with your Golden Retriever, planning a 
 - Fresh ginger tea and wholesome thalis delivered directly to your workstation.
 
 ### 5. For Small Groups, Reunions & Full-Property Buyouts (Up to 70 Guests)
-- 9 distinct boutique cottages and suites accommodating groups of 10 to large private buyouts of up to 70 guests.
+- 7 distinct boutique cottages and suites accommodating groups of 10 to large private buyouts of up to 70 guests.
 - Private lawns and terraces for evening bonfires, acoustic music, and barbecue setups.
 - Dedicated group catering featuring traditional Kumaoni feasts.
 - Ample gated private parking for multiple SUVs.
@@ -160,7 +160,7 @@ Whether you are driving up from Gurugram with your Golden Retriever, planning a 
 
 ## Accommodation Options & Direct Tariff Matrix at Stone Heritage Mukteshwar
 
-Explore our 9 handcrafted [Mukteshwar room options](/stay/), each constructed with local stone masonry and cedar wood. Booking directly via our website or WhatsApp saves you 20% compared to online travel portals.
+Explore our 7 handcrafted [Mukteshwar room options](/stay/), each constructed with local stone masonry and cedar wood. Booking directly via our website or WhatsApp saves you 20% compared to online travel portals.
 
 ### Room Categories, Capacity & Direct Booking Tariff Table (2026 Season)
 

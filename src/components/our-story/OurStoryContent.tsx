@@ -71,7 +71,7 @@ export function OurStoryContent() {
                   Stone Heritage is a luxury cottage homestay and boutique resort hotel property situated along the scenic Bhowali-Dhanachuli Road in Mukteshwar, Uttarakhand. Designed as a mountain sanctuary away from urban noise, our property pairs the warmth, personalized care, and home-cooked meals of a traditional cottage homestay with the privacy, luxury stone cottages, and modern amenities of a boutique resort hotel in Mukteshwar.
                 </p>
                 <p>
-                  Built with hand-chiseled local stone, wooden rafters, and wide Himalayan-view balconies, Stone Heritage celebrates the rich architectural legacy of the Kumaon region while offering 9 thoughtfully configured rooms and suites.
+                  Built with hand-chiseled local stone, wooden rafters, and wide Himalayan-view balconies, Stone Heritage celebrates the rich architectural legacy of the Kumaon region while offering 7 thoughtfully configured rooms and suites.
                 </p>
               </div>
             </motion.div>
@@ -227,7 +227,7 @@ export function OurStoryContent() {
               <span className="w-8 h-8 rounded-full bg-accent/10 text-accent font-serif font-bold flex items-center justify-center mb-4">2</span>
               <h3 className="font-serif text-xl font-medium text-primary mb-2">Boutique Expansion</h3>
               <p className="text-primary/75 text-sm font-light leading-relaxed">
-                Over time, we expanded into 9 unique rooms and suites — including multi-bedroom family retreats, romantic view balconies, and dedicated workation suites.
+                Over time, we expanded into 7 unique rooms and suites — including multi-bedroom family retreats, romantic view balconies, and dedicated workation suites.
               </p>
             </div>
 

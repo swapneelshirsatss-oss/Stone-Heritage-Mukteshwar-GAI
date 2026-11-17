@@ -113,7 +113,7 @@ Many devotees combine their Diwali mountain vacation with an early morning visit
 
 ## 5. Accommodations at Stone Heritage: Handcrafted Stone Cottages & Suites
 
-Unlike sterile city hotels, our boutique property features **9 verified handcrafted units** built from natural mountain stone and fragrant cedar wood, accommodating private family buyouts, couples, and small group retreats.
+Unlike sterile city hotels, our boutique property features **7 verified handcrafted units** built from natural mountain stone and fragrant cedar wood, accommodating private family buyouts, couples, and small group retreats.
 
 ![Stone cottage room interior at Stone Heritage Mukteshwar](/images/rooms/vintage-room.webp)
 

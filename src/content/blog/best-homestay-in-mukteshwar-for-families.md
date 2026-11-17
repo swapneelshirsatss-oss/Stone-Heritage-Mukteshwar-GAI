@@ -1,8 +1,8 @@
 ---
 title: 'Best Homestay in Mukteshwar for Families (2026 Guide)'
 metaTitle: 'Best Family Homestay in Mukteshwar (2026 Guide & Tariffs)'
-metaDescription: 'Looking for the best homestay in Mukteshwar for families? Stone Heritage features 9 stone cottages, family suites, pure veg kitchen & 180° Himalayan views.'
-excerpt: "Looking for the best homestay in Mukteshwar for families? Discover Stone Heritage's 9 heritage stone cottages, real reviews & genuine Mukteshwar location."
+metaDescription: 'Looking for the best homestay in Mukteshwar for families? Stone Heritage features 7 stone cottages, family suites, pure veg kitchen & 180° Himalayan views.'
+excerpt: "Looking for the best homestay in Mukteshwar for families? Discover Stone Heritage's 7 heritage stone cottages, real reviews & genuine Mukteshwar location."
 date: 'July 28, 2026'
 author: 'Akash'
 category: 'Travel Guide'
@@ -14,7 +14,7 @@ readTime: '6 min read'
 
 Mukteshwar is one of the most beautiful hill destinations in Uttarakhand — known for its panoramic Himalayan views, peaceful orchards, and cooler weather almost year-round. But finding a genuine homestay in Mukteshwar itself, rather than a property that's simply marketed as "near" it, isn't always easy. Many stays advertised for the area are actually located in nearby villages like Ramgarh or Bhowali, a real drive away from Mukteshwar's own attractions.
 
-At Stone Heritage, we're proud to be exactly what our name promises — an authentic heritage homestay located directly in Mukteshwar, consistently rated among the [best places to stay in Mukteshwar](/blog/best-places-to-stay-in-mukteshwar/), offering 9 individually designed stone cottage rooms for families, couples, and groups who want more than just a place to sleep.
+At Stone Heritage, we're proud to be exactly what our name promises — an authentic heritage homestay located directly in Mukteshwar, consistently rated among the [best places to stay in Mukteshwar](/blog/best-places-to-stay-in-mukteshwar/), offering 7 individually designed stone cottage rooms for families, couples, and groups who want more than just a place to sleep.
 
 ---
 
@@ -54,7 +54,7 @@ Based on what families consistently look for when choosing where to stay in the 
 - **Outdoor spaces** for bonfires, stargazing, and morning views
 - **A rating and review history** you can actually trust
 
-Stone Heritage is built around every one of these, across 9 distinct rooms rather than a single one-size-fits-all layout — explore our [Mukteshwar Valley Resort & Family Cottages](/mukteshwar-valley-resort/) guide or our [Homestay Near Mukteshwar, Uttarakhand Host Guide](/blog/homestay-near-mukteshwar-uttarakhand/) for complete gallery and category details.
+Stone Heritage is built around every one of these, across 7 distinct rooms rather than a single one-size-fits-all layout — explore our [Mukteshwar Valley Resort & Family Cottages](/mukteshwar-valley-resort/) guide or our [Homestay Near Mukteshwar, Uttarakhand Host Guide](/blog/homestay-near-mukteshwar-uttarakhand/) for complete gallery and category details.
 
 <div id="direct-vs-ota-table-placeholder"></div>
 
@@ -156,7 +156,7 @@ Many properties marketed online for Mukteshwar (including stays listed under Ram
 ## Frequently Asked Questions (FAQs)
 
 ### 1. What is the best homestay in Mukteshwar for families?
-Stone Heritage Mukteshwar is widely recognized as one of the best homestays for families due to its authentic 9 stone cottage rooms, direct location in Mukteshwar proper, pure vegetarian home-cooked Kumaoni meals, pet-friendly gardens, and 4.8-star Google rating across 267+ verified guest reviews.
+Stone Heritage Mukteshwar is widely recognized as one of the best homestays for families due to its authentic 7 stone cottage rooms, direct location in Mukteshwar proper, pure vegetarian home-cooked Kumaoni meals, pet-friendly gardens, and 4.8-star Google rating across 267+ verified guest reviews.
 
 ### 2. How much does a family homestay in Mukteshwar cost per night?
 Room tariffs at Stone Heritage Mukteshwar start from **₹1,500** per night for single workation setups, **₹2,000** for Cedar Room, **₹3,500 – ₹4,200** for family rooms like Copper & Brass, and **₹4,500 – ₹5,000** for the multi-generational Stonewood Family Retreat. Booking direct guarantees the lowest tariffs with zero OTA commissions.

@@ -105,7 +105,7 @@ To ensure you choose a reliable stay that fits your specific needs, verify these
 | **Architecture** | Native handcrafted stone & cedar wood cottages | Modern concrete blocks & steel frames |
 | **Hospitality** | Family-run by local hosts Akash & team — personal care | Interchangeable hotel staff & front desk scripts |
 | **Food & Kitchen** | Freshly prepared pure-vegetarian home-cooked meals | Mass-produced hotel buffet lines |
-| **Atmosphere** | Tranquil, uncrowded (only 9 individual rooms) | High-density rooms, noisy corridors & elevators |
+| **Atmosphere** | Tranquil, uncrowded (only 7 individual rooms) | High-density rooms, noisy corridors & elevators |
 | **Location** | Peaceful, tucked near Bhatelia with 180° Himalayan views | Often built on busy, noisy commercial roads |
 | **Pet Friendliness** | Fully pet friendly with wide open garden lawns | Often restricted or zero-pet policies |
 | **Local Insights** | First-hand host recommendations for hidden trails & viewpoints | Generic tour desk brochures |
@@ -114,7 +114,7 @@ To ensure you choose a reliable stay that fits your specific needs, verify these
 
 ## Our Stone Cottage Room Options (₹1,500 – ₹5,000 / Night)
 
-Whether you are traveling solo, as a couple, or with an extended multi-generational family, we offer 9 tailored room options:
+Whether you are traveling solo, as a couple, or with an extended multi-generational family, our 7-room boutique homestay offers tailored room options:
 
 - **Stonewood Family Retreat (₹4,500 – ₹5,000):** 2 King beds, 4-6 guest capacity, private balcony & panoramic mountain views.
 - **Stone and Story Suite (₹4,000 – ₹4,500):** Premium couple's suite with panoramic Himalayan peak views.

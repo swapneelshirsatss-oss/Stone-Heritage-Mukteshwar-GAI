@@ -110,7 +110,7 @@ export function Stay() {
 
         <div className="mb-8 text-center mt-16">
           <h2 className="text-3xl font-serif font-bold text-primary mb-2">Room Tariff & Capacity Comparison</h2>
-            <p className="text-sm text-primary/70">Compare capacity, bed types, and amenities across all 9 stone cottage rooms.</p>
+            <p className="text-sm text-primary/70">Compare capacity, bed types, and amenities across all 7 stone cottage rooms.</p>
           </div>
 
           <div className="overflow-x-auto bg-white shadow-sm border border-stone-200 rounded-2xl mb-16">

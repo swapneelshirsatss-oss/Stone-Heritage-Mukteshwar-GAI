@@ -56,7 +56,7 @@ Unlike commercial hill stations, Mukteshwar remains an unhurried sanctuary. Morn
 
 ## Who Runs Stone Heritage? (Our Story & Credentials)
 
-Stone Heritage is owned and personally operated by Akash, Harsh, and Priyanka, who restored a 19th-century stone structure on Bhowali-Dhanachuli Road into a nine-unit homestay over several years, working with local Kumaoni masons to preserve the original lime-mortar construction rather than replacing it. The day-to-day guest experience is run by resident caretakers Naveen and Pawan and Chef Akshay, who has cooked Kumaoni food professionally for over a decade — learn more about [our hosts and team](/our-story/).
+Stone Heritage is owned and personally operated by Akash, Harsh, and Priyanka, who restored a 19th-century stone structure on Bhowali-Dhanachuli Road into a seven-unit homestay over several years, working with local Kumaoni masons to preserve the original lime-mortar construction rather than replacing it. The day-to-day guest experience is run by resident caretakers Naveen and Pawan and Chef Akshay, who has cooked Kumaoni food professionally for over a decade — learn more about [our hosts and team](/our-story/).
 
 We maintain a 4.8★ average across 267+ verified reviews on Google Business Profile and TripAdvisor, and we link to both rather than only showing curated quotes here, so you can read the unfiltered guest history yourself.
 
@@ -108,7 +108,7 @@ Set among apple, plum, and peach orchards, away from Mukteshwar's commercial str
 
 ## Rooms & Rates at Stone Heritage Mukteshwar
 
-Nine boutique units across suites, cottages, and deluxe rooms, sleeping up to 70 guests total — explore all [room options & amenities](/stay/) or visit our dedicated [Mukteshwar Valley Resort & Cottages landing page](/mukteshwar-valley-resort/).
+Seven boutique units across suites, cottages, and deluxe rooms, sleeping up to 70 guests total — explore all [room options & amenities](/stay/) or visit our dedicated [Mukteshwar Valley Resort & Cottages landing page](/mukteshwar-valley-resort/).
 
 | Room | EP | CP | MAP | Max Guests | Highlight |
 | :--- | :--- | :--- | :--- | :--- | :--- |

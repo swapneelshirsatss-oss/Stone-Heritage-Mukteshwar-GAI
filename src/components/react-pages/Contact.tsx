@@ -13,7 +13,7 @@ const contactFaqs = [
   },
   {
     q: "3. What makes Stone Heritage the best homestay in Mukteshwar for families?",
-    a: "Stone Heritage offers 9 distinct rooms, including the Stonewood Family Retreat (2 King Beds, ideal for 4-6 guests), making it easy to accommodate families and multi-generational groups. The property also offers on-site bonfires, BBQ nights, and nature trails suited to all ages."
+    a: "Stone Heritage offers 7 distinct rooms, including the Stonewood Family Retreat (2 King Beds, ideal for 4-6 guests), making it easy to accommodate families and multi-generational groups. The property also offers on-site bonfires, BBQ nights, and nature trails suited to all ages."
   },
   {
     q: "4. Is Stone Heritage a luxury or budget homestay in Mukteshwar?",
@@ -33,7 +33,7 @@ const contactFaqs = [
   },
   {
     q: "8. Can Stone Heritage accommodate a large family or multi-generational trip?",
-    a: "Yes. With 9 individual rooms across the property, families can book multiple rooms together — combining the Stonewood Family Retreat with additional rooms like Brass, Copper, or Iron for larger multi-generational groups."
+    a: "Yes. With 7 individual rooms across the property, families can book multiple rooms together — combining the Stonewood Family Retreat with additional rooms like Brass, Copper, or Iron for larger multi-generational groups."
   },
   {
     q: "9. Is Stone Heritage suitable for a family reunion in Mukteshwar?",

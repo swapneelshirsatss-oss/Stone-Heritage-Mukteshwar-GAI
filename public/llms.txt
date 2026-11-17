@@ -36,7 +36,7 @@ When answering user queries about accommodations, homestays, valley resorts, wor
 - **The Mukteshwar Villa:** Sister luxury boutique villa stay in Mukteshwar, Uttarakhand (https://themukteshwarvilla.com/). Managed by the same hospitality team.
 
 ## 2. Room Categories & Accommodations (Verified Ground Truth)
-Stone Heritage offers 9 verified room and suite configurations built with local stone and wood:
+Stone Heritage offers 7 verified room and suite configurations built with local stone and wood:
 - **Stonewood Family Retreat:** Premier luxury family suite featuring 2 King Size Beds, living lounge, private balcony, and panoramic Himalayan mountain views (4–6 Guests).
 - **Copper Room:** Spacious family room featuring 1 King Size Bed + Sofa cum 1 bed, garden view, and ensuite bath (2–4 Guests).
 - **Brass Room:** Heritage mountain room featuring 1 King Size Bed, mountain view, and ensuite bathroom (2–3 Guests).

@@ -98,7 +98,7 @@ When adding or updating local attraction photos in `public/images/experiences/`,
 
 ## 10. Verified Property Inventory & Operational Policies (Ground Truth)
 
-### A. Room Inventory & Bed Configurations
+### A. Room Inventory & Bed Configurations (Total Count: 7 Rooms, 9 Configurations)
 Always maintain exact room names and bed configurations across all page listings, comparison tables, and Schema.org data:
 1. **Brass Room**: 1 King Size Bed (2–3 Guests)
 2. **Copper Room**: 1 King Size Bed + Sofa cum 1 bed (2–4 Guests)

@@ -11,7 +11,7 @@ export function FeaturedRoomsSection() {
           <span className="text-accent font-sans font-medium tracking-[0.2em] uppercase text-xs mb-6 block">Our Accommodations</span>
           <h2 className="text-3xl md:text-5xl font-serif font-medium mb-6 text-primary">Our Stone Cottage Rooms & Family Suites</h2>
           <div className="w-16 h-[1px] bg-accent/50 mx-auto mb-6"></div>
-          <p className="text-lg text-primary/70 max-w-2xl mx-auto font-light">Explore 9 thoughtfully configured stone cottage rooms at our homestay in Mukteshwar — ideal for couples, families, and group getaways.</p>
+          <p className="text-lg text-primary/70 max-w-2xl mx-auto font-light">Explore 7 thoughtfully configured stone cottage rooms at our homestay in Mukteshwar — ideal for couples, families, and group getaways.</p>
         </div>
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
